@@ -1,13 +1,10 @@
 services:
   lrctl:
     image: release.exabeam.com/docker-local/logrhythm/collection/collection-release/lrctl
-    version: 6.7.7
+    version: 6.8.7
   open-collector:
     image: release.exabeam.com/docker-local/logrhythm/collection/collection-release/opencollector
-    version: 6.0.0
-  metrics:
-    image: release.exabeam.com/docker-local/logrhythm/collection/collection-release/metrics
-    version: 6.0.8
+    version: 6.1.0
   eventhubbeat:
     image: release.exabeam.com/docker-local/logrhythm/collection/collection-release/beats/eventhubbeat
     version: 6.0.10
@@ -79,7 +76,7 @@ services:
     version: 6.1.0
   o365beat:
     image: release.exabeam.com/docker-local/logrhythm/collection/collection-release/beats/o365beat
-    version: 6.0.1
+    version: 6.0.2
   salesforceauditbeat:
     image: release.exabeam.com/docker-local/logrhythm/collection/collection-release/beats/salesforceauditbeat
     version: 6.0.0
@@ -88,7 +85,7 @@ services:
     version: 6.0.1
   boxbeat:
     image: release.exabeam.com/docker-local/logrhythm/collection/collection-release/beats/boxbeat
-    version: 6.0.0
+    version: 6.0.1
   chatgptbeat:
     image: release.exabeam.com/docker-local/logrhythm/collection/collection-release/beats/chatgptbeat
     version: 6.0.0
@@ -98,6 +95,16 @@ services:
   githubbeat:
     image: release.exabeam.com/docker-local/logrhythm/collection/collection-release/beats/githubbeat
     version: 6.0.0
+  claudeactivitiesbeat:
+    image: release.exabeam.com/docker-local/logrhythm/collection/collection-release/beats/claudeactivitiesbeat
+    version: 6.0.0
+  nessusbeat:
+    image: release.exabeam.com/docker-local/logrhythm/collection/collection-release/beats/nessusbeat
+    version: 6.0.0
+  insightvmbeat:
+    image: release.exabeam.com/docker-local/logrhythm/collection/collection-release/beats/insightvmbeat
+    version: 6.0.0
+  
 utilities:
   lrjq:
     image: release.exabeam.com/docker-local/logrhythm/collection/collection-release/lrjq
